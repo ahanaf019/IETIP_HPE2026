@@ -1,6 +1,10 @@
 # From Convolution to State Space: A Comparative Analysis of CNN, Transformer, and Mamba Models for Head Pose Estimation
 
+![Fig](./figs/full_01.jpg)
+
 This repository contains the implementation used in the paper **“From Convolution to State Space: A Comparative Analysis of CNN, Transformer, and Mamba Models for Head Pose Estimation.”** It provides a common training and evaluation pipeline for nine landmark-free head pose estimation (HPE) models from the CNN, Transformer, and Mamba families.
+
+
 
 The experiments compare prediction accuracy and computational efficiency under two evaluation protocols using 300W-LP, AFLW2000, and BIWI.
 
